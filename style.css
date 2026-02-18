@@ -1,0 +1,140 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  display: flex;
+  max-width: 1000px;
+  width: 100%;
+  padding: 20px;
+  gap: 60px;
+  align-items: center;
+}
+
+.left {
+  flex: 1;
+}
+
+.left h1 {
+  color: #1877f2;
+  font-size: 60px;
+  margin-bottom: 10px;
+}
+
+.left p {
+  font-size: 24px;
+  color: #1c1e21;
+}
+
+.right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.login-box {
+  background: white;
+  padding: 20px;
+  width: 350px;
+  border-radius: 8px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 14px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: 1px solid #dddfe2;
+  font-size: 16px;
+}
+
+.login-box input:focus {
+  outline: none;
+  border-color: #1877f2;
+  box-shadow: 0 0 0 2px #e7f3ff;
+}
+
+.login-btn {
+  width: 100%;
+  background: #1877f2;
+  color: white;
+  border: none;
+  padding: 14px;
+  font-size: 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.login-btn:hover {
+  background: #166fe5;
+}
+
+.forgot {
+  display: block;
+  margin: 14px 0;
+  color: #1877f2;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+hr {
+  margin: 15px 0;
+  border: 1px solid #dddfe2;
+}
+
+.create-btn {
+  background: #42b72a;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.create-btn:hover {
+  background: #36a420;
+}
+
+.message {
+  margin-top: 10px;
+  color: red;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  body {
+    height: auto;
+    padding: 40px 10px;
+  }
+
+  .container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .left h1 {
+    font-size: 48px;
+  }
+
+  .left p {
+    font-size: 18px;
+  }
+}
